@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Responsive personal portfolio showcasing Skills, Projects, and contact information.">
+        <link rel="icon" href=" c:\Users\NIRA\Desktop\cal.jpg" type=" c:\Users\NIRA\Desktop\9504fffe-51ea-4de5-a7c9-18c042e9354d.jpg">
+        <title>RESPONSIVE PERSONAL PORTFOLIO WEBSITE</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <a class="skip-link" href="#main" tabindex="0">Skip to content</a>
+        <header>
+            <h1>Welcome to my Responsive Personal Portfolio Website</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html" aria-colspan="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contacts.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <main id="main">
+                <section>
+                    <h2>I am a student of Uganda Christian University(UCU) doing BSIT and am in first year second semester</h2>
+                    <p>Welcome to my Responsive personal portfolio website! Here you can get information about my skills, projects, and how to reach me.</p>
+                </section>
+            </main>
+        </main>
+        <footer>
+            <p>&copy; 2005 My Portfolio. God Cares</p>
+            <p>&copy; <span id="year">2005</span>My portfolio. God Cares.</p>
+        </footer>
+        <script src="js/main.js"></script>
+        <script>
+            (function(){
+                var y = document.getElementById('year');
+                if(y) y.textContent = new Date().getFullYear();
+            })();
+        </script>
+    </body>
+</html>
